@@ -1,0 +1,7 @@
+apiVersion: apps.k8s.io/v1.18/cluster-resources/deployment.crd.yaml
+kind: ClusterResourceDefinition
+metadata:
+  name: deployment
+spec:
+  version: v1.18
+  kind: Deployment

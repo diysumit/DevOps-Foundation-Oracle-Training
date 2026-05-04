@@ -1,0 +1,6 @@
+https://www.jenkins.io/download/
+java -jar jenkins.war --httpPort=9090                      
+Remote Trigger                                               
+http://localhost:9090/job/Remote%20Trigger/build?token=1234
+
+https://github.com/vishymails/JenkinsJavaProject
